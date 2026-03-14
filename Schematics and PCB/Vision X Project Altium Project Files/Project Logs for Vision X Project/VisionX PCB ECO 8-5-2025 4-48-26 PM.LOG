@@ -1,0 +1,25 @@
+Removed Pin From Net: NetName=GND Pin=boot-1
+Removed Pin From Net: NetName=boot Pin=boot-4
+Removed Pin From Net: NetName=EN Pin=EN-2
+Removed Pin From Net: NetName=GND Pin=EN-3
+Removed Pin From Net: NetName=GND Pin=U2-39_10
+Removed Pin From Net: NetName=GND Pin=U2-39_11
+Removed Pin From Net: NetName=GND Pin=U2-39_12
+Removed Pin From Net: NetName=GND Pin=U2-39_13
+Removed Pin From Net: NetName=GND Pin=U2-39_14
+Removed Pin From Net: NetName=GND Pin=U2-39_15
+Removed Pin From Net: NetName=GND Pin=U2-39_16
+Removed Pin From Net: NetName=GND Pin=U2-39_17
+Removed Pin From Net: NetName=GND Pin=U2-39_18
+Removed Pin From Net: NetName=GND Pin=U2-39_19
+Removed Pin From Net: NetName=GND Pin=U2-39_20
+Removed Pin From Net: NetName=GND Pin=U2-39_21
+Change Component Designator: OldDesignator=3.3 NewDesignator=Vcc 3.3
+Change Component Designator: OldDesignator=5 NewDesignator=5V in
+Change Component Designator: OldDesignator=GN NewDesignator=GNDin
+Added Pin To Net: NetName=boot Pin=boot-1
+Added Pin To Net: NetName=GND Pin=boot-4
+Added Pin To Net: NetName=GND Pin=EN-2
+Added Pin To Net: NetName=EN Pin=EN-3
+Added Member To Class: ClassName=VisionX Member=Component U2 ESP32-WROOM-32E_(16MB)
+Added Member To Class: ClassName=VisionX Member=Component Vcc 3.3 pad

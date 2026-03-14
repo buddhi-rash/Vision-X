@@ -1,0 +1,12 @@
+Change Component Footprint: Designator=Buz1 Old Footprint=FP-MRS25-MFG New Footprint=FP-MRS25-MFG
+Change Component Footprint: Designator=buz2 Old Footprint=FP-MRS25-MFG New Footprint=FP-MRS25-MFG
+Change Component Footprint: Designator=R3 Old Footprint=FP-MRS25-MFG New Footprint=FP-MRS25-MFG
+Change Component Footprint: Designator=R4 Old Footprint=FP-MRS25-MFG New Footprint=FP-MRS25-MFG
+Change Component Footprint: Designator=R5 Old Footprint=FP-MRS25-MFG New Footprint=FP-MRS25-MFG
+Change Component Footprint: Designator=R6 Old Footprint=FP-MRS25-MFG New Footprint=FP-MRS25-MFG
+Add Pin To Net: Unknown Pin: Pin boot-1
+Add Pin To Net: Unknown Pin: Pin boot-2
+Add Pin To Net: Unknown Pin: Pin EN-1
+Add Pin To Net: Unknown Pin: Pin EN-2
+Add Class Member: Failed to add class member : Component boot Push Button Normally Opened
+Add Class Member: Failed to add class member : Component EN Push Button Normally Opened

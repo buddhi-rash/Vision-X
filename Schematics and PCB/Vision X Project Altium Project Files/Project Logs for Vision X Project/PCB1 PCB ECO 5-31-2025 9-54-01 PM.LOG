@@ -1,0 +1,6 @@
+Removed Pin From Net: NetName=buz1+ Pin=U2-37
+Change Component Designator: OldDesignator=3.3 NewDesignator=Vcc 3.3
+Change Component Designator: OldDesignator=5V NewDesignator=5V in
+Change Component Designator: OldDesignator=GND NewDesignator=GNDin
+Added Pin To Net: NetName=buz+ Pin=U2-13
+Added Net: Name=buz+

@@ -1,0 +1,21 @@
+----------------------------------------------------------------------------------------------------------------------------------
+NCDrill File Report For: VisionX.PcbDoc   6/7/2025  12:15:05 PM
+----------------------------------------------------------------------------------------------------------------------------------
+
+Layer Pair : Top Layer to Bottom Layer
+ASCII RoundHoles File : VisionX.TXT
+EIA File   : VisionX.DRL
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T1      8mil (0.201mm)                                            Round             12        PTH        0.53inch (13.34mm)
+T2      28mil (0.711mm)                                           Round             22        PTH        5.22inch (132.63mm)
+T3      30mil (0.749mm)                                           Round             12        PTH        2.37inch (60.21mm)
+T4      30mil (0.762mm)                                           Round             16        PTH        3.19inch (81.02mm)
+T5      40mil (1.021mm)                                           Round             3         PTH        0.20inch (5.08mm)
+T6      47mil (1.199mm)                                           Round             8         PTH        1.32inch (33.64mm)
+T7      91mil (2.301mm)                                           Round             3         PTH        1.21inch (30.64mm)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              76
+
+Total Processing Time (hh:mm:ss) : 00:00:00

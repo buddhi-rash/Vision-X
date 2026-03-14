@@ -1,0 +1,13 @@
+Output: NC Drill Files
+Type  : NC Drill
+From  : Project [Vision X Project.PrjPcb]
+   Generated File[VisionX.TXT]
+   Generated File[VisionX.DRL]
+   Generated File[VisionX.LDP]
+   Generated File[VisionX.DRR]
+
+
+Files Generated   : 4
+Documents Printed : 0
+
+Finished Output Generation At 12:15:05 PM On 6/7/2025

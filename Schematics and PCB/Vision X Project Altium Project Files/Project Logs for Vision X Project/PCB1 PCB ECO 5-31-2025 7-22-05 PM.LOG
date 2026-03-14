@@ -1,0 +1,30 @@
+Removed Pin From Net: NetName=GND Pin=C6-1
+Removed Pin From Net: NetName=EN Pin=C6-2
+Added Component: Designator=boot(SW_TS-1109)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Samtec Inc."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "TS-1109"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/TS-1109/Samtec%20Inc./view-part/106451/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=EN(SW_TS-1109)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Samtec Inc."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "TS-1109"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/TS-1109/Samtec%20Inc./view-part/106451/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=boot-1
+Added Pin To Net: NetName=boot Pin=boot-2
+Added Pin To Net: NetName=GND Pin=boot-3
+Added Pin To Net: NetName=boot Pin=boot-4
+Added Pin To Net: NetName=EN Pin=C6-1
+Added Pin To Net: NetName=GND Pin=C6-2
+Added Pin To Net: NetName=GND Pin=EN-1
+Added Pin To Net: NetName=EN Pin=EN-2
+Added Pin To Net: NetName=GND Pin=EN-3
+Added Pin To Net: NetName=EN Pin=EN-4
+Added Member To Class: ClassName=VisionX Member=Component boot TS-1109
+Added Member To Class: ClassName=VisionX Member=Component EN TS-1109
